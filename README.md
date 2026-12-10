@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hey there 👋
 
 <!--
 **jade9712/jade9712** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
